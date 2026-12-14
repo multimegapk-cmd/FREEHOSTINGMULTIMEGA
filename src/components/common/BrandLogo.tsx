@@ -27,3 +27,4 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   }
 
    return null;
+  };
