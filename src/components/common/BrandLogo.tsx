@@ -26,18 +26,4 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     );
   }
 
-  return (
-    <span className={`inline-flex items-center gap-2.5 select-none ${className}`}>
-      <span
-        className="inline-flex h-8 w-8 items-center justify-center rounded-lg font-display text-sm font-extrabold tracking-tight text-white shrink-0"
-        style={{ backgroundColor: 'var(--mm-accent, #FF5A36)' }}
-        aria-hidden="true"
-      >
-        M
-      </span>
-      <span className="font-display text-lg font-extrabold tracking-tight whitespace-nowrap text-[var(--mm-text-primary)]">
-        {storeName || 'MULTI MEGA'}
-      </span>
-    </span>
-  );
-};
+   return null;
