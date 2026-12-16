@@ -21,7 +21,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         src={logoUrl}
         alt={storeName || 'MULTI MEGA'}
         referrerPolicy="no-referrer"
-        className={`${heightClass} w-auto max-w-[200px] object-contain ${className}`}
+       className={`${heightClass} w-auto max-w-[200px] object-contain ${className}`}
       />
     );
   }
