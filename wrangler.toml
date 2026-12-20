@@ -19,7 +19,7 @@ SEED_DEMO_PRODUCTS = "false"
 directory = "./dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
-run_worker_first = ["/api/*", "/media/*"]
+run_worker_first = ["/api/*", "/media/*", "/sitemap.xml"]
 
 # Optional Cloudflare R2 media bucket (requires a credit card on file in Cloudflare Billing).
 # Keep commented out for 100% cardless Git / Deploy-to-Cloudflare deployments.
